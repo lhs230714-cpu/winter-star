@@ -1,0 +1,9 @@
+__pycache__/
+.DS_Store
+assets/*
+!assets/README.md
+private/
+*Photo-Test*
+work/memory-v11/*template.html
+work/memory-v11/*qa.html
+work/memory-v11/mobile-input.html
